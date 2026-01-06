@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login & Sign Up – Auth UI</title>
+  <link rel="stylesheet" href="home.css" />
+</head>
+<body>
+  <div class="auth-wrapper">
+    <!-- Background gradient glow -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <div class="auth-container">
+      <!-- Tabs -->
+      <input type="radio" name="tab" id="tab-login" checked />
+      <input type="radio" name="tab" id="tab-signup" />
+
+      <div class="auth-tabs">
+        <label for="tab-login" class="tab-label">Login</label>
+        <label for="tab-signup" class="tab-label">Sign Up</label>
+        <div class="tab-indicator"></div>
+      </div>
+
+      <div class="auth-inner">
+        <!-- Login form -->
+        <form class="form form-login" autocomplete="off">
+          <h2>Welcome back</h2>
+          <p class="form-text">
+            Log in to continue learning and track your progress.
+          </p>
+
+          <div class="input-group">
+            <label for="login-email">Email</label>
+            <div class="input-shell">
+              <span class="input-icon">@</span>
+              <input
+                type="email"
+                id="login-email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label for="login-password">Password</label>
+            <div class="input-shell">
+              <span class="input-icon">🔒</span>
+              <input
+                type="password"
+                id="login-password"
+                placeholder="Enter your password"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-row form-row-inline">
+            <label class="check-label">
+              <input type="checkbox" />
+              <span>Remember me</span>
+            </label>
+            <a href="#" class="link-muted">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="btn-primary">
+            Login
+          </button>
+
+          <p class="switch-text">
+            Don’t have an account?
+            <label for="tab-signup" class="switch-link">Sign up</label>
+          </p>
+        </form>
+
+        <!-- Sign up form -->
+        <form class="form form-signup" autocomplete="off">
+          <h2>Create an account</h2>
+          <p class="form-text">
+            Join and get access to all courses, tracks, and certificates.
+          </p>
+
+          <div class="input-group">
+            <label for="signup-name">Full name</label>
+            <div class="input-shell">
+              <span class="input-icon">👤</span>
+              <input
+                type="text"
+                id="signup-name"
+                placeholder="Your name"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label for="signup-email">Email</label>
+            <div class="input-shell">
+              <span class="input-icon">@</span>
+              <input
+                type="email"
+                id="signup-email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label for="signup-password">Password</label>
+            <div class="input-shell">
+              <span class="input-icon">🔒</span>
+              <input
+                type="password"
+                id="signup-password"
+                placeholder="Create a strong password"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label for="signup-confirm">Confirm password</label>
+            <div class="input-shell">
+              <span class="input-icon">✅</span>
+              <input
+                type="password"
+                id="signup-confirm"
+                placeholder="Repeat your password"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label class="check-label">
+              <input type="checkbox" required />
+              <span>I agree to the Terms & Privacy Policy</span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn-primary">
+            Create account
+          </button>
+
+          <p class="switch-text">
+            Already have an account?
+            <label for="tab-login" class="switch-link">Login</label>
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
